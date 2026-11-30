@@ -1,4 +1,4 @@
-
+print("WhatsApp Security Scanner v2.0")
 from urllib.parse import urlparse
 import re
 import ipaddress
