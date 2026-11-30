@@ -54,3 +54,4 @@ if __name__ == "__main__":
     link = input("Enter URL to scan: ")
     scan_url(link)
   
+print("WhatsApp Security Scanner v2.0")
